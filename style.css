@@ -1,0 +1,44 @@
+body{
+    margin:0%;
+    font-family: "Montserrat","sans-serif";
+    background-color: azure;
+}
+
+.container{
+    background-color: cornsilk;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+    margin: 0 auto;
+    margin-top: 50px;
+    text-align: center;
+    max-width: 500px;
+    border-radius: 500px;
+    padding: 28px;
+}
+
+form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 65px;
+}
+
+form input[type="text"]{
+    padding: 13px;
+    border: none;
+    outline: none;
+    font-size: 18px;
+    width: 62%;
+}
+
+form input[type="submit"]{
+    background-color: darkkhaki;
+    color: aliceblue;
+    border: none;
+    padding: 9px 19px;
+    border-radius: 7px;
+}
+
+img{
+    height:53px;
+    width:53px;
+}
